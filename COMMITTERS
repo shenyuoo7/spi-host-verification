@@ -1,0 +1,29 @@
+This file contains the list of individuals with write access to the OpenTitan
+repository, who are responsible for the final approval and merge of
+contributions. See doc/project/committers.md for more information.
+
+Committers are listed alphabetically by surname in the format:
+* Full Name (GitHubID)
+
+Committer list:
+* Andrea Caforio (andrea-caforio)
+* Harry Callahan (hcallahan-lowrisc)
+* Yi-Hsuan Deng (sasdf)
+* Siemen Dhooghe (siemen11)
+* Pascal Etterli (etterli)
+* Hakim Filali (h-filali)
+* Chris Frantz (cfrantz)
+* Michael Gautschi (gautschimi)
+* Alex Jones (AlexJones0)
+* Andreas Kurth (andreaskurth)
+* Adrian Lees (alees24)
+* Marno van der Maas (marnovandermaas)
+* Luís Marques (luismarques)
+* Pascal Nasahl (nasahlpa)
+* Amaury Pouly (pamaury)
+* Kinza Qamar Zaman (KinzaQamar)
+* Douglas Reis (engdoreis)
+* Rupert Swarbrick (rswarbrick)
+* Martin Velay (martin-velay)
+* Pirmin Vogel (vogelpi)
+* James Wainwright (jwnrt)

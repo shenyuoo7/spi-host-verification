@@ -2,24 +2,23 @@
 
 针对同一 SPI 外设的连续写读和多片选切换构建周期级测试台，跟踪命令接收、片选、串行时钟与收发字节。检查接收端停顿和软件复位后事务能否在正确边界继续。
 
-**[查看核心源码 · `tb_spi_host_fsm.sv`](tb_spi_host_fsm.sv)**
+## 系统源码
 
-[tb_spi_host_fsm.sv](tb_spi_host_fsm.sv)
+系统采用 [opentitan](https://github.com/lowRISC/opentitan/tree/26decc722ba3f21d04908faee9fdd926d42d305e) 的源码快照，点击下列目录或文件即可查看实现。
 
-## 快速运行
+- [SPI控制器RTL与验证](hw/ip/spi_host)
+- [SoC集成](hw)
+- [设备软件](sw/device)
 
-在本仓库根目录运行。环境要求：Verilator、g++ 和 make。
+[原工程构建与运行说明](README.upstream.md)
 
-```sh
-sh run.sh
-```
+## 本仓库扩展
 
-## 验证范围
+**[查看核心源码 · `tb_spi_host_fsm.sv`](project-extensions/spi-host-verification/tb_spi_host_fsm.sv)**
 
-Verilator 状态机仿真中，接收暂停五个时钟期间片选保持、串行时钟稳定，恢复就绪后读满两字节。软件复位后又完成一条单字节全双工命令。
+[扩展说明、输入样例及运行步骤](project-extensions/spi-host-verification/README.md)。运行其中命令前，将当前目录切换到 `project-extensions/spi-host-verification`。
 
-[输入格式、接口说明与更多用法](IMPLEMENTATION.md)
+本快照收录芯片设计与功能验证工程；独立渗透测试与侧信道实验套件未纳入。
 
-## 接口与来源
+原工程的 GitHub Actions 配置保存在 `.github/upstream-workflows/`，可在本地查阅。
 
-随仓附有 opentitan 的相关设计文件及许可，供本地复现。[文件来源与版本](UPSTREAM.md)
