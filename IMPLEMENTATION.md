@@ -10,7 +10,7 @@ OpenTitan's generic enable flop. Its checks follow the
 | RX backpressure | Shift-register interface | Hold RX ready low at a byte boundary; verify five stalled cycles with frozen SCK and suppressed data movement; resume with the expected count |
 | Software reset | CSB, SCK and byte strobes | Hold CS1 after one byte, reset the FSM back to idle, then run a new bidirectional command on CS0 |
 
-Run `sh portfolio/run.sh` with Verilator, g++ and make. The test drives the
+Run `sh run.sh` with Verilator, g++ and make. The test drives the
 command and shift-register ready/valid boundaries directly. It checks byte
 strobes and pin-control timing; data content, TL-UL, FIFOs, full-IP UVM and
 coverage collection require the upstream DVSim regression.

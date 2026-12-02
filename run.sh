@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 here=$(CDPATH='' cd -- "$(dirname "$0")" && pwd)
-root=$(CDPATH='' cd -- "$here/.." && pwd)
+root=$(CDPATH='' cd -- "$here/vendor/opentitan" && pwd)
 build=$(mktemp -d)
 trap 'rm -r -- "$build"' EXIT
 verilator --binary --timing --assert --top-module tb_spi_host_fsm \
