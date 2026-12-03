@@ -17,8 +17,4 @@ Verilator 状态机仿真中，接收暂停五个时钟期间片选保持、串�
 
 - [查看核心源码 · tb_spi_host_fsm.sv](project-extensions/spi-host-verification/tb_spi_host_fsm.sv)
 - [SPI控制器RTL与验证](hw/ip/spi_host) · [SoC集成](hw) · [设备软件](sw/device)
-- [接口、输入格式与示例](project-extensions/spi-host-verification/IMPLEMENTATION.md)
-
-## 开源组件与许可
-
-OpenTitan 提供SPI Host 控制器及其 RTL。这里验证 SPI Host 的功能行为。 [OpenTitan 固定版本](https://github.com/lowRISC/opentitan/tree/26decc722ba3f21d04908faee9fdd926d42d305e) · [构建文档](README.upstream.md) · [许可说明](LICENSE) · [NOTICE](NOTICE)
+- [接口、输入格式与示例](project-extensions/spi-host-verification/IMPLEMENTATION.md) · [OpenTitan 工程文档](README.upstream.md)
